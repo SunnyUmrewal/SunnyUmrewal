@@ -1,16 +1,18 @@
-## Hi there 👋
+# 💫 About Me:
+Hey, I'm Sunny Umrewal! 👋<br><br>Software Developer | Full-Stack Web Developer | Full stack Gen AI<br><br>About Me:<br><br>- 🎓 Pursuing B.Tech in Computer Engineering | **8.2 CGPA**<br>- 💼 Former Web Development Intern at **ITJobxs** (January – Dec 2026).<br>- 💻 Built 10+ personal projects using different web technologies.<br>- 🧠 Solved 500+ DSA problems across LeetCode, GeeksforGeeks, and HackerRank.<br>- ⭐ Achieved 6 stars in Problem Solving on HackerRank.<br>- 🤖 Exploring Generative AI, LLMs, and Prompt Engineering.<br>- 📚 Always curious about learning new technologies and understanding how things work.<br><br> 💼 Professional Experience<br><br>### Web Development Intern | ITJobxs<br>*January 2026 – Dec 2026 | Remote*<br><br>During my internship, I worked on both the design and development of a fully responsive web page for a section of ITJobxs.<br><br>Some of my contributions included:<br><br>- Worked on designing and developing a fully responsive web page, ensuring a consistent experience across different screen sizes.<br>- Architected a JWT-based authentication and bot detection system, reducing fake registrations by 35% and blocking malicious traffic by 35%.<br>- Integrated Google reCAPTCHA v3 with custom rate-limiting middleware to strengthen application security.<br>- Helped block 500+ daily bot requests and reduce automated spam by 60%.<br><br> 🛠️ Tech Stack<br><br>**Languages**<br>- Java<br>- JavaScript<br><br>**Frontend Development**<br>- HTML5, CSS3<br>- React.js<br>- Bootstrap<br>- Tailwind CSS<br>-  Shadcn ui<br><br>**Backend Development**<br>- Node.js<br>- Express.js<br>- REST APIs<br>- JWT Authentication<br><br>**Database**<br>- MongoDB<br><br>**Tools & Technologies**<br>- Git & GitHub<br>- VS Code<br>- IntelliJ IDEA<br>- Postman<br>- Thunder Client<br><br>**Currently Exploring**<br>- Generative AI<br>- Large Language Models (LLMs)<br>- Prompt Engineering<br>- AI-powered application development<br><br>## 🧩 Problem Solving & DSA<br><br>- 500+ problems solved across coding platforms.<br>- 6-star HackerRank Problem Solving achievement.<br>- Regular practice of Data Structures and Algorithms using Java.<br>- Interested in problem-solving techniques, algorithm optimization, and Dynamic Programming.<br><br>⭐ Thanks for visiting my profile! Feel free to explore my repositories and check out what I'm building.
 
-<!--
-**SunnyUmrewal/SunnyUmrewal** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
-Here are some ideas to get you started:
+## 🌐 Socials:
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/https://www.linkedin.com/in/sunnyumrewal/) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:umrewalsunny@gmail.com) 
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+# 💻 Tech Stack:
+![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![PHP](https://img.shields.io/badge/php-%23777BB4.svg?style=for-the-badge&logo=php&logoColor=white) ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white) ![Bootstrap](https://img.shields.io/badge/bootstrap-%238511FA.svg?style=for-the-badge&logo=bootstrap&logoColor=white) ![EJS](https://img.shields.io/badge/ejs-%23B4CA65.svg?style=for-the-badge&logo=ejs&logoColor=black) ![NPM](https://img.shields.io/badge/NPM-%23CB3837.svg?style=for-the-badge&logo=npm&logoColor=white) ![Nodemon](https://img.shields.io/badge/NODEMON-%23323330.svg?style=for-the-badge&logo=nodemon&logoColor=%BBDEAD) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![React Router](https://img.shields.io/badge/React_Router-CA4245?style=for-the-badge&logo=react-router&logoColor=white) ![Redux](https://img.shields.io/badge/redux-%23593d88.svg?style=for-the-badge&logo=redux&logoColor=white) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![Vite](https://img.shields.io/badge/vite-%23646CFF.svg?style=for-the-badge&logo=vite&logoColor=white) ![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white) ![Socket.io](https://img.shields.io/badge/Socket.io-black?style=for-the-badge&logo=socket.io&badgeColor=010101) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/github%20actions-%232671E5.svg?style=for-the-badge&logo=githubactions&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![Epic Games](https://img.shields.io/badge/epicgames-%23313131.svg?style=for-the-badge&logo=epicgames&logoColor=white)
+# 📊 GitHub Stats:
+![](https://github-readme-stats.shion.dev/api?username=SunnyUmrewal&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
+![](https://streak-stats.demolab.com/?user=SunnyUmrewal&theme=dark&hide_border=false)<br/>
+![](https://github-readme-stats.shion.dev/api/top-langs/?username=SunnyUmrewal&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+
+---
+[![](https://komarev.com/ghpvc/?username=SunnyUmrewal&icon=1&color=0)](https://visitcount.itsvg.in)
+
+<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
